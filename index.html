@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jessica Ardelia Putri — Portofolio Digital</title>
+<meta name="description" content="Portofolio digital Jessica Ardelia Putri, calon Graphic Designer & Network Technician, SMK Negeri 2 Kudus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#0a1630;--bg2:#b1d0fc;--bg3:#060d1e;--o1:#3b86e0;--o2:#1d57ad;--o3:rgba(130,200,255,.30);--acc:#6cb2ff;--acc2:#a9d4ff;--card:rgba(255,255,255,.06);--line:rgba(169,212,255,.18);--tx:#e8f1ff;--mut:#9db4d6;--nav:rgba(8,18,40,.72);--st:#fff;--st2:#a9d4ff;--sc:#cfe6ff}
+:root[data-theme=light]{--bg1:#d9ebff;--bg2:#a9d2ff;--bg3:#f2f8ff;--o1:#7fbaff;--o2:#c3e0ff;--o3:rgba(80,160,255,.28);--acc:#1f6fd6;--acc2:#12408f;--card:rgba(255,255,255,.7);--line:rgba(31,111,214,.22);--tx:#0c2347;--mut:#43618f;--nav:rgba(236,246,255,.78);--st:#3d8fe8;--st2:#79b6ff;--sc:#5aa6f5}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:16px/1.65 Inter,system-ui,sans-serif;color:var(--tx);background:radial-gradient(900px 520px at 85% -5%,var(--o1) 0,transparent 60%),radial-gradient(700px 520px at 0 40%,var(--o2) 0,transparent 60%),radial-gradient(800px 520px at 100% 85%,var(--o3) 0,transparent 60%),linear-gradient(180deg,var(--bg2),var(--bg1) 45%,var(--bg3));background-attachment:fixed;overflow-x:hidden;transition:background .4s,color .4s}
+body::before,body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0}
+body::before{background:radial-gradient(1.5px 1.5px at 8% 12%,var(--st),transparent),radial-gradient(1px 1px at 22% 30%,var(--st2),transparent),radial-gradient(2px 2px at 36% 8%,var(--st),transparent),radial-gradient(1px 1px at 52% 22%,var(--st2),transparent),radial-gradient(1.5px 1.5px at 68% 14%,var(--st),transparent),radial-gradient(1px 1px at 81% 34%,var(--st2),transparent),radial-gradient(2px 2px at 93% 10%,var(--st),transparent),radial-gradient(1px 1px at 14% 62%,var(--st2),transparent),radial-gradient(1.5px 1.5px at 44% 74%,var(--st),transparent),radial-gradient(1px 1px at 76% 66%,var(--st2),transparent),radial-gradient(1.5px 1.5px at 90% 86%,var(--st),transparent),radial-gradient(1px 1px at 3% 88%,var(--st2),transparent),radial-gradient(1.5px 1.5px at 60% 92%,var(--st),transparent);}
+body::after{background:radial-gradient(1px 1px at 5% 38%,var(--st2),transparent),radial-gradient(1.5px 1.5px at 17% 8%,var(--st),transparent),radial-gradient(1px 1px at 29% 52%,var(--st),transparent),radial-gradient(2px 2px at 41% 36%,var(--st2),transparent),radial-gradient(1px 1px at 57% 6%,var(--st),transparent),radial-gradient(1.5px 1.5px at 71% 48%,var(--st2),transparent),radial-gradient(1px 1px at 85% 58%,var(--st),transparent),radial-gradient(1.5px 1.5px at 97% 40%,var(--st2),transparent),radial-gradient(1px 1px at 25% 80%,var(--st),transparent),radial-gradient(2px 2px at 66% 82%,var(--st2),transparent),radial-gradient(1px 1px at 48% 58%,var(--st),transparent),radial-gradient(1.5px 1.5px at 12% 46%,var(--st),transparent);}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+.sky .star{position:absolute}
+.sky .dot{position:absolute;border-radius:50%;background:var(--st);box-shadow:0 0 6px var(--st);animation:tw var(--d) var(--l) ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.1;transform:scale(.6)}to{opacity:1;transform:scale(1.2)}}
+h1,h2,h3{font-family:Poppins,sans-serif;line-height:1.2}
+a{color:inherit;text-decoration:none}
+main,header,footer{position:relative;z-index:1}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:10;background:var(--nav);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;height:58px}
+.logo{font:700 17px Poppins;color:var(--acc2);margin-right:auto;white-space:nowrap}
+nav ul{display:flex;gap:4px;list-style:none;padding:0;overflow-x:auto;scrollbar-width:none}
+nav li a{display:block;padding:6px 12px;border-radius:99px;font-size:14px;color:var(--mut);white-space:nowrap;transition:.2s}
+nav li a:hover{color:var(--tx);background:var(--card)}
+#lang{cursor:pointer;border:1px solid var(--acc);background:transparent;color:var(--acc2);font:600 13px Poppins;padding:6px 14px;border-radius:99px}
+#lang:hover,#theme:hover{background:var(--acc);color:#fff}
+#theme{cursor:pointer;border:1px solid var(--acc);background:transparent;color:var(--acc2);font-size:15px;line-height:1;width:34px;height:32px;border-radius:99px}
+section{padding:84px 0 20px}
+.tag{font:600 12px Poppins;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+h2{font-size:clamp(26px,4vw,34px);margin:6px 0 28px}
+#home{min-height:92vh;display:flex;align-items:center;padding:40px 0}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
+h1{font-size:clamp(34px,6vw,58px);margin:10px 0 12px}
+h1 span{background:linear-gradient(90deg,var(--tx),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hl{font:600 clamp(16px,2.4vw,20px) Poppins;color:var(--acc2)}
+.sub{color:var(--mut);margin:14px 0 26px;max-width:520px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 24px;border-radius:99px;font:600 14px Poppins;border:1px solid var(--acc);transition:.25s}
+.btn.p{color:#fff;background:linear-gradient(135deg,#5aaaff,#2f6fd1);border-color:transparent;box-shadow:0 8px 24px rgba(74,155,245,.35)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(108,178,255,.35)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span,.pill{padding:5px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:13px;color:var(--acc2)}
+.avatar{position:relative;width:min(300px,70vw);aspect-ratio:1;margin:auto;border-radius:50%;padding:8px;background:conic-gradient(from 200deg,#6cb2ff,#1d4d99,#a9d4ff,#6cb2ff);box-shadow:0 0 70px rgba(74,155,245,.5)}
+.avatar::after{content:"";position:absolute;inset:-22px;border-radius:50%;border:1px dashed var(--line)}
+.avatar>div{width:100%;height:100%;border-radius:50%;overflow:hidden;background:var(--bg2);display:grid;place-items:center;font:700 64px Poppins;color:var(--acc2);position:relative}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.star{position:absolute;width:22px;height:22px;background:var(--sc);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);filter:drop-shadow(0 0 8px var(--acc));animation:tw 3s ease-in-out infinite alternate;z-index:2}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;backdrop-filter:blur(6px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card h3{font-size:18px;margin-bottom:12px;color:var(--acc2)}
+.card p+p{margin-top:12px}
+.lv{list-style:none;padding:0}
+.lv li{position:relative;display:flex;justify-content:space-between;gap:12px;padding:10px 0 14px;font-size:15px}
+.lv li::before,.lv li::after{content:"";position:absolute;left:0;bottom:4px;height:4px;border-radius:9px}
+.lv li::before{width:100%;background:var(--line)}
+.lv li::after{width:var(--l);background:linear-gradient(90deg,#2f6fd1,#8fc6ff);box-shadow:0 0 10px rgba(108,178,255,.6)}
+.lv em{font-style:normal;font-size:12px;color:var(--acc2);white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.proj{padding:0;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.proj:hover{transform:translateY(-6px);border-color:var(--acc);box-shadow:0 14px 40px rgba(47,111,209,.3)}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--o2),var(--o1));display:grid;place-items:center;color:var(--mut);font-size:13px;position:relative;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pb{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pb h3{margin:0;font-size:18px;color:var(--tx)}
+.meta{font-size:13px;color:var(--mut)}
+details{border-top:1px solid var(--line);padding-top:10px;font-size:14.5px}
+summary{cursor:pointer;font:600 14px Poppins;color:var(--acc)}
+details b{color:var(--acc2)}
+details ul{padding-left:18px;margin:2px 0 8px}
+.tl{border-left:2px solid var(--line);padding-left:24px;display:grid;gap:18px}
+.tl .card{position:relative}
+.tl .card::before{content:"";position:absolute;left:-33px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--acc);box-shadow:0 0 14px var(--acc)}
+.tl h3{color:var(--tx);margin-bottom:4px}
+.tl ul{padding-left:18px;margin-top:8px;color:var(--mut)}
+.ct{display:grid;gap:14px}
+.ct a{display:block}
+.ct small{display:block;font:600 11px Poppins;letter-spacing:.14em;color:var(--acc);text-transform:uppercase}
+footer{text-align:center;padding:50px 20px 36px;color:var(--mut);font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.hero .sub{margin-inline:auto}.btns,.chips{justify-content:center}.avatar{order:-1;width:min(230px,62vw)}.logo{display:none}nav ul{margin-right:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+<i class="star" style="top:12%;left:6%;width:12px;height:12px;animation-delay:.4s"></i>
+<i class="star" style="top:20%;left:46%;width:16px;height:16px;animation-delay:1.6s"></i>
+<i class="star" style="top:9%;right:10%;width:14px;height:14px;animation-delay:2.2s"></i>
+<i class="star" style="top:48%;left:3%;width:18px;height:18px;animation-delay:.9s"></i>
+<i class="star" style="top:58%;right:4%;width:12px;height:12px;animation-delay:2.8s"></i>
+<i class="star" style="top:76%;left:38%;width:14px;height:14px;animation-delay:1.1s"></i>
+<i class="star" style="top:88%;right:22%;width:18px;height:18px;animation-delay:.2s"></i>
+<i class="star" style="top:70%;left:12%;width:10px;height:10px;animation-delay:2s"></i>
+</div>
+<nav><div class="wrap">
+<a class="logo" href="#home">✦Jessie✦</a>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects" data-en="Projects">Proyek</a></li>
+<li><a href="#journey" data-en="Journey">Perjalanan</a></li>
+<li><a href="#contact" data-en="Contact">Kontak</a></li>
+</ul>
+<button id="theme" type="button" aria-label="Ganti tema / Toggle theme">☾</button>
+<button id="lang" type="button" aria-label="Ganti bahasa / Switch language">ID</button>
+</div></nav>
+
+<main class="wrap">
+<section id="home"><div class="hero">
+<div>
+<p class="tag" data-en="Digital Portfolio">Portofolio Digital</p>
+<h1>Jessica <span>Ardelia Putri</span></h1>
+<p class="hl" data-en="Aspiring Graphic Designer &amp; Network Technician">Calon Graphic Designer &amp; Network Technician</p>
+<p class="sub" data-en="Computer and Network Engineering student at SMK Negeri 2 Kudus. Show Your Skills, Build Your Future.">Siswa Teknik Komputer dan Jaringan SMK Negeri 2 Kudus. Show Your Skills, Build Your Future.</p>
+<div class="btns">
+<a class="btn p" href="#projects" data-en="View Projects">Lihat Proyek</a>
+<a class="btn" href="files/portofolio-ID.pdf" download data-en="Download Portfolio (ID)">Unduh Portofolio (ID)</a>
+<a class="btn" href="files/portofolio-EN.pdf" download>Download Portfolio (EN)</a>
+</div>
+<div class="chips"><span data-en="Graphic Design">Desain Grafis</span><span data-en="Computer Networking">Jaringan Komputer</span></div>
+</div>
+<div style="position:relative">
+<i class="star" style="top:2%;right:6%"></i><i class="star" style="bottom:8%;left:2%;width:14px;height:14px;animation-delay:1s"></i>
+<div class="avatar"><div>JA<img src="img/je.jpg" alt="Foto Jessica Ardelia Putri" onerror="this.remove()"></div></div>
+</div>
+</div></section>
+
+<section id="about">
+<p class="tag">About</p><h2 data-en="About Me">Tentang Saya</h2>
+<div class="grid">
+<div class="card" style="grid-column:1/-1">
+<p data-en="I am Jessica Ardelia Putri, a Grade 12 student majoring in Computer and Network Engineering (TKJ) with an interest in graphic design and computer networking. In design, I create posters and banners with Canva. In networking, I have learned LAN cable making, crimping, cable splicing, fiber optic practice, and Wi-Fi connection testing.">Saya Jessica Ardelia Putri, siswa kelas XII jurusan Teknik Komputer dan Jaringan (TKJ) yang tertarik pada desain grafis dan jaringan komputer. Di bidang desain, saya membuat poster dan banner dengan Canva. Di bidang jaringan, saya mempelajari pembuatan kabel LAN, crimping, penyambungan kabel, praktik fiber optic, serta pengujian koneksi Wi-Fi.</p>
+<p data-en="My four-month internship at Nashr Print Advertising taught me to work carefully, follow instructions, and take responsibility for my work. I want to keep growing my creativity and technical skills to become a reliable graphic designer or network technician.">Selama empat bulan PKL di Nashr Print Advertising melatih saya bekerja teliti, mengikuti arahan, dan bertanggung jawab atas hasil pekerjaan. Saya ingin terus mengembangkan kreativitas dan keterampilan teknis agar dapat menjadi graphic designer atau network technician yang andal.</p>
+<div class="chips"><span data-en="Creative">Kreatif</span><span data-en="Meticulous">Teliti</span><span data-en="Patient">Sabar</span></div>
+</div>
+<div class="card"><h3>SMK Negeri 2 Kudus</h3><p data-en="Computer and Network Engineering · Class XII TKJ 4 · 2024–2027">Teknik Komputer dan Jaringan · Kelas XII TKJ 4 · 2024–2027</p></div>
+<div class="card"><h3 data-en="Career Target">Target Karier</h3><p data-en="Graphic designer or network technician; open to internships and entry-level jobs.">Graphic designer atau network technician; terbuka untuk magang dan pekerjaan tingkat pemula.</p></div>
+</div></section>
+
+<section id="skills">
+<p class="tag">Skills</p><h2 data-en="Skills &amp; Tools">Skill &amp; Tools</h2>
+<div class="grid">
+<div class="card"><h3>Hard Skill</h3><ul class="lv">
+<li style="--l:66%"><span data-en="Canva / graphic design">Canva / desain grafis</span><em data-en="Intermediate">Menengah</em></li>
+<li style="--l:66%"><span data-en="Making posters, banners, and layouts">Membuat poster, banner, dan layout</span><em data-en="Intermediate">Menengah</em></li>
+<li style="--l:66%"><span data-en="LAN network cabling">Pengkabelan jaringan LAN</span><em data-en="Intermediate">Menengah</em></li>
+<li style="--l:66%"><span data-en="Cable splicing">Penyambungan kabel</span><em data-en="Intermediate">Menengah</em></li>
+<li style="--l:33%"><span data-en="Cable testing">Pengujian kabel</span><em data-en="Basic">Dasar</em></li>
+</ul></div>
+<div class="card"><h3>Soft Skill</h3><ul class="lv">
+<li style="--l:66%"><span data-en="Creativity, accuracy, responsibility">Kreativitas, ketelitian, tanggung jawab</span><em data-en="Intermediate">Menengah</em></li>
+<li style="--l:66%"><span data-en="Teamwork and time management">Kerja sama dan manajemen waktu</span><em data-en="Intermediate">Menengah</em></li>
+<li style="--l:66%"><span data-en="Willingness to learn">Kemauan belajar</span><em data-en="Intermediate">Menengah</em></li>
+</ul>
+<h3 style="margin-top:22px">Tools</h3>
+<div class="tools" style="margin-top:0"><span class="pill">Canva</span><span class="pill" data-en="Laptop / Phone">Laptop / HP</span><span class="pill">Router</span><span class="pill" data-en="LAN cable &amp; crimping tool">Kabel LAN &amp; alat crimping</span><span class="pill" data-en="Cable tester">Alat penguji kabel</span><span class="pill" data-en="Fiber optic practice kit">Peralatan praktik fiber optic</span></div></div>
+</div></section>
+
+<section id="projects">
+<p class="tag">Projects</p><h2 data-en="Featured Projects">Proyek Unggulan</h2>
+<div class="grid">
+
+<article class="card proj">
+<div class="ph"><span>Poster Hari Pahlawan</span><img src="img/proyek1.jpeg" alt="Poster Hari Pahlawan buatan Jessica" loading="lazy" onerror="this.remove()"></div>
+<div class="pb">
+<h3 data-en="Designing a Heroes' Day Poster">Membuat Desain Poster Hari Pahlawan</h3>
+<p class="meta" data-en="2–3 days · Individual · Canva, laptop / phone">2–3 hari · Individu · Canva, laptop / HP</p>
+<details><summary data-en="See details">Lihat detail</summary>
+<p><b data-en="Challenge:">Masalah:</b> <span data-en="The Heroes' Day commemoration needed to be conveyed through an attractive, easy-to-understand visual.">Peringatan Hari Pahlawan perlu disampaikan lewat media visual yang menarik dan mudah dipahami.</span></p>
+<p><b data-en="What I did:">Pekerjaan saya:</b></p>
+<ul data-en="<li>Chose the poster theme</li><li>Selected colors and fonts</li><li>Built the layout in Canva</li><li>Adjusted image, text, and quote elements</li>"><li>Menentukan tema poster</li><li>Memilih warna dan font</li><li>Menyusun layout di Canva</li><li>Menyesuaikan elemen gambar, teks, dan kutipan</li></ul>
+<p><b data-en="Result:">Hasil:</b> <span data-en="An attractive, tidy digital poster that met the need.">Poster digital yang menarik, rapi, dan sesuai dengan kebutuhan.</span></p>
+</details></div></article>
+
+<article class="card proj">
+<div class="ph"><span>Fiber Optic</span><img src="img/proyek2.jpeg" alt="Praktik penyambungan kabel fiber optic" loading="lazy" onerror="this.remove()"></div>
+<div class="pb">
+<h3 data-en="Fiber Optic Network Cabling">Pengkabelan Jaringan Fiber Optic</h3>
+<p class="meta" data-en="1–2 days · Team · Fiber optic cable, FO practice kit">1–2 hari · Tim · Kabel fiber optic, peralatan praktik FO</p>
+<details><summary data-en="See details">Lihat detail</summary>
+<p><b data-en="Challenge:">Masalah:</b> <span data-en="Fiber optic cabling requires knowing the cable types and being precise when splicing, so it had to be learned through hands-on practice.">Pengkabelan fiber optic menuntut pemahaman jenis kabel dan ketelitian saat penyambungan, sehingga perlu dipelajari lewat praktik langsung.</span></p>
+<p><b data-en="What I did:">Pekerjaan saya:</b></p>
+<ul data-en="<li>Identified fiber optic cable types</li><li>Studied the parts of the cable</li><li>Practiced splicing as instructed</li>"><li>Mengenali jenis kabel fiber optic</li><li>Mempelajari bagian-bagian kabel</li><li>Praktik penyambungan kabel sesuai arahan</li></ul>
+<p><b data-en="Result:">Hasil:</b> <span data-en="Understood the basics of fiber optic cabling and how it is used in networks.">Saya memahami dasar pengkabelan fiber optic dan penggunaannya dalam jaringan.</span></p>
+</details></div></article>
+
+<article class="card proj">
+<div class="ph"><span>Wi-Fi</span><img src="img/proyek3.jpeg" alt="Pengujian koneksi Wi-Fi di laptop" loading="lazy" onerror="this.remove()"></div>
+<div class="pb">
+<h3 data-en="Wi-Fi Connection Testing and Checking">Pengujian dan Pemeriksaan Koneksi Wi-Fi</h3>
+<p class="meta" data-en="1 day · Team · Router, laptop / phone">1 hari · Tim · Router, laptop / HP</p>
+<details><summary data-en="See details">Lihat detail</summary>
+<p><b data-en="Challenge:">Masalah:</b> <span data-en="Devices had to be confirmed to connect to Wi-Fi and have a working connection. If not, the cause had to be found.">Perangkat perlu dipastikan dapat tersambung ke Wi-Fi dan koneksinya berjalan. Bila belum, penyebabnya harus dicari.</span></p>
+<p><b data-en="What I did:">Pekerjaan saya:</b></p>
+<ul data-en="<li>Connected devices to Wi-Fi</li><li>Checked connection status</li><li>Troubleshot devices that could not connect</li>"><li>Menghubungkan perangkat ke Wi-Fi</li><li>Memeriksa status koneksi</li><li>Mengecek kendala jika perangkat belum tersambung</li></ul>
+<p><b data-en="Result:">Hasil:</b> <span data-en="Connection status was identified, then either used or followed up if there was a problem.">Kondisi koneksi diketahui, lalu dapat digunakan atau ditindaklanjuti bila ada masalah.</span></p>
+</details></div></article>
+
+</div></section>
+
+<section id="journey">
+<p class="tag">Experience &amp; Achievements</p><h2 data-en="Experience &amp; Achievements">Pengalaman &amp; Prestasi</h2>
+<div class="tl">
+<div class="card"><p class="meta" data-en="Internship (PKL) · 4 months">PKL · 4 bulan</p><h3>Nashr Print Advertising</h3>
+<ul data-en="<li>Finishing of printed products</li><li>Backlink optimization</li><li>Customer service</li>"><li>Finishing produk cetak</li><li>Optimasi backlink</li><li>Customer service</li></ul>
+<p style="margin-top:10px;color:var(--mut);font-size:14px" data-en="Learned to work carefully, follow instructions, and take responsibility for assigned work.">Belajar mengerjakan tugas dengan teliti, mengikuti arahan, dan bertanggung jawab atas pekerjaan yang diberikan.</p></div>
+<div class="card"><p class="meta" data-en="Organization">Organisasi</p><h3>Pramuka — Penegak Laksana</h3>
+<p style="color:var(--mut);font-size:14px" data-en="Scouting up to the Penegak Laksana level. Position: PDD.">Mengikuti Pramuka hingga tingkat Penegak Laksana. Jabatan: PDD.</p></div>
+</div></section>
+
+<section id="contact">
+<p class="tag">Contact</p><h2 data-en="Let's Connect!">Mari Terhubung!</h2>
+<div class="grid">
+<div class="card"><p data-en="I am open to internships, work placements, and jobs in graphic design and computer networking.">Saya terbuka untuk PKL, magang, dan pekerjaan di bidang desain grafis maupun jaringan komputer.</p>
+<div class="btns" style="margin-top:18px"><a class="btn p" href="mailto:jessicaardelia098@gmail.com" data-en="Send Email">Kirim Email</a></div></div>
+<div class="card ct">
+<a href="mailto:jessicaardelia098@gmail.com"><small>Email</small>jessicaardelia098@gmail.com</a>
+<a href="https://www.linkedin.com/in/jessicaardelia" target="_blank" rel="noopener"><small>LinkedIn</small>linkedin.com/in/jessicaardelia</a>
+<a href="https://github.com/jessicaardelia" target="_blank" rel="noopener"><small>GitHub</small>github.com/jessicaardelia</a>
+<a href="https://www.instagram.com/jessieardeliaa" target="_blank" rel="noopener"><small>Instagram</small>@jessieardeliaa</a>
+<div><small data-en="City">Kota Domisili</small>Kudus</div>
+</div></div></section>
+</main>
+
+<footer>© 2026 Jessica Ardelia Putri · SMK Negeri 2 Kudus · XII TKJ 4</footer>
+
+<script>
+var en=false,b=document.getElementById('lang');
+b.onclick=function(){
+  en=!en;
+  document.documentElement.lang=en?'en':'id';
+  document.querySelectorAll('[data-en]').forEach(function(e){
+    if(!e.dataset.id)e.dataset.id=e.innerHTML;
+    e.innerHTML=en?e.dataset.en:e.dataset.id;
+  });
+  b.textContent=en?'EN':'ID';
+};
+(function(){var k=document.querySelector('.sky'),f=document.createDocumentFragment();
+for(var i=0;i<70;i++){var d=document.createElement('i'),z=1+Math.random()*2.2;
+d.className='dot';d.style.cssText='left:'+(Math.random()*100)+'%;top:'+(Math.random()*100)+'%;width:'+z+'px;height:'+z+'px;--d:'+(1.5+Math.random()*3.5).toFixed(1)+'s;--l:-'+(Math.random()*5).toFixed(1)+'s';
+if(i%3==0)d.style.background=d.style.boxShadow='0 0 0 transparent',d.style.background='var(--st2)';
+f.appendChild(d)}k.insertBefore(f,k.firstChild)})();
+var tb=document.getElementById('theme'),root=document.documentElement;
+function paint(){tb.textContent=root.dataset.theme==='light'?'☀':'☾'}
+paint();
+tb.onclick=function(){
+  var n=root.dataset.theme==='light'?'dark':'light';
+  root.dataset.theme=n;paint();
+  try{localStorage.setItem('theme',n)}catch(e){}
+};
+</script>
+</body>
+</html>
